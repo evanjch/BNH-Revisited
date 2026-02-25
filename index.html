@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Evan Chekal">
+    <title>Bear Ninja Hunter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h2>Bear, Ninja, Hunter</h2>
+
+    <p class="subtitle">Play against the computer!</p>
+
+    <ul class="rules">
+        <li>Bear defeats Ninja</li>
+        <li>Ninja defeats Hunter</li>
+        <li>Hunter defeats Bear</li>
+    </ul>
+    
+    <p>Choose one of the buttons to start playing.</p>
+
+    <hr>
+
+    <div class="button-row">
+        <button onclick="playGame('Bear')">Bear</button>
+        <button onclick="playGame('Ninja')">Ninja</button>
+        <button onclick="playGame('Hunter')">Hunter</button>
+    </div>
+
+    <hr>
+
+    <div id="results"></div>
+    <div id="win-counter"></div>
+
+    <hr id="bottom-hr" style="display:none;">
+    <button id="play-again" onclick="resetDisplay()" style="display:none;">
+        Play Again
+    </button>
+    <hr id="final-hr" style="display:none;">
+
+    <script src="js/script.js"></script>
+</body>
+</html>
